@@ -1,8 +1,8 @@
 # Hi there 👋, I'm Harini Nandasena  
 
-🎓 I’m an **undergraduate at Sabaragamuwa University of Sri Lanka**, following the **Information Systems degree program**.  
-💻 I’m also pursuing a **Software Engineering degree at Informatics Institute of Technology (IIT), affiliated with the University of Westminster (UK)**.  
-🌱 Passionate about **software development, problem-solving, and continuous learning**.  
+- 🎓 I’m an **undergraduate at Sabaragamuwa University of Sri Lanka**, following the **Information Systems degree program**.  
+- 💻 I’m also pursuing a **Software Engineering degree at Informatics Institute of Technology (IIT), affiliated with the University of Westminster (UK)**.  
+- 🌱 Passionate about **software development, problem-solving, and continuous learning**.  
 
 ---
 
